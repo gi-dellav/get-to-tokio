@@ -1,5 +1,18 @@
 [book]
-authors = []
+authors = ["Get to Tokio maintainers"]
 language = "en"
 src = "src"
-title = "Get to Tokio"
+title = "Zero to Production with Tokio, Tower & Axum"
+description = "Build async web and non-web applications in Rust. From first Future to production-ready Axum services."
+edition = "2021"
+
+[output.html]
+mathjax-support = false
+git-repository-url = "https://github.com/get-to-tokio/get-to-tokio"
+edit-url-template = "https://github.com/get-to-tokio/get-to-tokio/edit/main/{path}"
+
+[rust]
+edition = "2021"
+
+[output.html.playground]
+runnable = true
